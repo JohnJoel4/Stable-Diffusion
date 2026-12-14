@@ -25,6 +25,10 @@ Generates an image from a natural-language prompt using a compact Stable Diffusi
 - How long does inference take in your runtime?
 - What are its failure cases and practical limitations?
 
+## Checkpoint format note
+
+The `segmind/tiny-sd` run reported that no Safetensors checkpoint was available and the repository supplied standard PyTorch checkpoint weights. The notebook therefore sets `use_safetensors=False` so Diffusers can load the available checkpoint format. Only load checkpoint files from sources you trust.
+
 ## Limitations
 
 Generation is stochastic and can produce artifacts or biased outputs. GPU is strongly recommended; CPU inference may be very slow.
